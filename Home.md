@@ -2,6 +2,8 @@ With FileNotify2 execute an action when a file is modified.
 
 FileNotify2 replaces FileNotify. We have learned from users since 1999 and completely redesigned this tool.
 
+You can download it [here](../raw/master/www/FileNotify2.zip)
+
 Very powerful functionnality : 
 * write your own script in C#, unlimited actions.
 * Very intuitive,  with plenty of script templates
